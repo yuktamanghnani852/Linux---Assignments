@@ -1,0 +1,29 @@
+Assignment 14
+
+Question:
+Check whether a number is an Armstrong number.
+
+Code:
+echo "Enter a Number"
+read num
+temp=$num
+sum=0
+digit=${#num}
+while [ $temp -gt 0 ]
+do
+    rem=$((temp%10))
+    power=$((rem**digit))
+    sum=$((sum+power))
+    temp=$((temp/10))
+done
+if [ $sum -eq $num ]
+then
+    echo "$num is an Armstrong Number"
+else
+    echo "$num is not Armstrong Number"
+fi
+
+Output:
+Enter a Number
+153
+153 is an Armstrong Number

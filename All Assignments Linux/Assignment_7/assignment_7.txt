@@ -1,0 +1,40 @@
+Assignment 7
+
+Question:
+Accept an operator and two numbers and display the result.
+
+Code:
+echo "Enter First Number"
+read a
+echo "Enter Second Number"
+read b
+echo "Enter Operator (+,-,/,*)"
+read op
+case $op in
+    +)
+    result=$((a+b))
+    ;;
+    -)
+    result=$((a-b))
+    ;;
+    /)
+    result=$((a/b))
+    ;;
+    \*)
+    result=$((a*b))
+    ;;
+    *)
+    echo "Invaild  Operator"
+    ;;
+esac
+echo "Result for ($op) is $result"
+
+Output:
+Enter First Number
+5
+Enter Second Number
+6
+Enter Operator (+,-,/,*)
+3
+Invaild  Operator
+Result for (3) is

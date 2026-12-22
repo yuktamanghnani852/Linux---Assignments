@@ -1,0 +1,26 @@
+Assignment 5
+
+Question:
+Input two numbers and print the larger one.
+
+Code:
+echo "Enter First Number"
+read a
+echo "Enter Second Number"
+read b
+if [ $a -gt $b ]
+then
+    echo "$a is the largest number"
+elif [ $b -gt $a ]
+then
+    echo "$b is the largest number"
+else
+    echo "Both Number are Equal"
+fi
+
+Output:
+Enter First Number
+8
+Enter Second Number
+6
+8 is the largest number

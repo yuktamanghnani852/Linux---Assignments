@@ -1,0 +1,45 @@
+Assignment 6
+
+Question:
+Accept the ages of three students and find the difference between the eldest and youngest.
+
+Code:
+echo "Enter age of first Student"
+read a
+echo "Enter age of Second Student"
+read b
+echo "Enter age of Third Student"
+read c
+if [ $a -gt $b ] && [ $a -gt $c ]
+then
+    eldest=$a
+elif [ $b -gt $a ] && [ $b -gt $c ]
+then
+    eldest=$b
+else
+    eldest=$c
+fi
+if [ $a -lt $b ] && [ $a -lt $c ]
+then
+    youngest=$a
+elif [ $b -lt $a ] && [ $b -lt $c ]
+then
+    youngest=$b
+else
+    youngest=$c
+fi
+difference=$((eldest-youngest))
+echo "Youngest age is $youngest"
+echo "Eldest age is $eldest"
+echo "Difference is $difference"
+
+Output:
+Enter age of first Student
+24
+Enter age of Second Student
+12
+Enter age of Third Student
+9
+Youngest age is 9
+Eldest age is 24
+Difference is 15

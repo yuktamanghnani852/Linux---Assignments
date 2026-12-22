@@ -1,0 +1,21 @@
+Assignment 8
+
+Question:
+Input a number and print its factorial.
+
+Code:
+echo "Enter The Number"
+read num
+fact=1
+i=1
+while [ $i -le $num ]
+do
+    fact=$((fact*i))
+    i=$((i+1))
+done
+echo "factorial of $num is $fact"
+
+Output:
+Enter The Number
+5
+factorial of 5 is 120
